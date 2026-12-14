@@ -23,6 +23,14 @@
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/>
 </a>
 
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Soham-Lodh&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views"/>
+&nbsp;
+<img src="https://img.shields.io/github/followers/Soham-Lodh?label=Followers&style=flat-square&color=181717&logo=github" alt="Followers"/>
+&nbsp;
+<img src="https://img.shields.io/github/stars/Soham-Lodh?affiliations=OWNER&label=Total%20Stars&style=flat-square&color=DAA520" alt="Total Stars"/>
+
 </div>
 
 <br/>
@@ -108,10 +116,22 @@ Currently focused on becoming better at designing systems that remain **fast, pr
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Soham-Lodh/Soham-Lodh/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Soham-Lodh/Soham-Lodh/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Soham-Lodh/Soham-Lodh/output/github-snake.svg" style="max-width: 100%; height: auto;" />
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./profile-3d-contrib/profile-night-rainbow.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./profile-3d-contrib/profile-green-animate.svg"
+  />
+  <img
+    alt="3D GitHub Contribution Graph"
+    src="./profile-3d-contrib/profile-night-rainbow.svg"
+    width="100%"
+  />
 </picture>
+
+<br/>
 
 <div align="center">
 
