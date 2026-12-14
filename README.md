@@ -22,9 +22,6 @@
 <a href="https://www.instagram.com/soham__lodh/?hl=en">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/>
 </a>
-
-<br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=Soham-Lodh&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views"/>
 &nbsp;
 <img src="https://img.shields.io/github/followers/Soham-Lodh?label=Followers&style=flat-square&color=181717&logo=github" alt="Followers"/>
