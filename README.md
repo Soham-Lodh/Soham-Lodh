@@ -107,8 +107,8 @@ Currently focused on becoming better at designing systems that remain **fast, pr
 ## GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Soham-Lodh&theme=dark&hide_border=true&include_all_commits=true&count_private=false" height="170"/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Soham-Lodh&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact&card_width=320" height="170"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=Soham-Lodh&theme=dark&hide_border=true&include_all_commits=true&count_private=false" height="170"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Soham-Lodh&theme=dark&hide_border=true&layout=compact&card_width=320" height="170"/>
 </p>
 
 <p align="center">
