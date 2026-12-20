@@ -109,9 +109,6 @@ Currently focused on becoming better at designing systems that remain **fast, pr
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=Soham-Lodh&theme=dark&hide_border=true&include_all_commits=true&count_private=false" height="170"/>
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Soham-Lodh&theme=dark&hide_border=true&layout=compact&card_width=320" height="170"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=Soham-Lodh&theme=dark&hide_border=true" height="170"/>
 </p>
 
