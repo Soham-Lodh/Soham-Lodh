@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://svg-banners.vercel.app/api?type=glitch&text1=Soham-Lodh&width=900&height=250" width="100%"/>
+<img src="/assets/header.svg" width="100%" alt="Soham Lodh Profile Banner"/>
 
 <br/>
 <a href="https://portfolio-soham-lodh.vercel.app/">
@@ -140,6 +140,6 @@ Currently focused on becoming better at designing systems that remain **fast, pr
 
 <div align="center">
 
-<sub>Building systems. Breaking bottlenecks. Learning continuously.</sub>
+<img src="/assets/thank-you-banner.svg" width="100%" alt="Thank You for visiting"/>
 
 </div>
