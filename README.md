@@ -118,6 +118,23 @@ Currently focused on becoming better at designing systems that remain **fast, pr
 <img src="https://img.shields.io/badge/Inngest-111111?style=for-the-badge"/>
 </p>
 
+### Generative AI & Agentic AI
+
+<p>
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM_Integration-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-555555?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Few_Shot_Prompting-555555?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM_Inference-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Token_Management-555555?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Structured_Outputs-333333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
+<img src="https://img.shields.io/badge/Agentic_AI-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ReAct_Agents-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Tool_Calling-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Injection_Testing-555555?style=for-the-badge"/>
+</p>
+
 ## GitHub
 
 <p align="center">
