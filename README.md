@@ -17,8 +17,8 @@
 </div>
 
 <br/>
-<a href="https://portfolio-soham-lodh.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white"/>
+<a href="https://sohamlodh.antideploy.com/">
+  <img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square" alt="Portfolio"/>
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/soham-lodh/">
