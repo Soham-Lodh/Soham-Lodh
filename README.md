@@ -1,6 +1,20 @@
 <div align="center">
 
-<img src="/assets/header.svg" width="100%" alt="Soham Lodh Profile Banner"/>
+<div align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=Soham-Lodh">
+  <picture>
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://www.gitskins.com/api/section/pixel-room?username=Soham-Lodh&amp;mode=light&amp;v=2026-12-31"
+    />
+    <img
+      src="https://www.gitskins.com/api/section/pixel-room?username=Soham-Lodh&amp;mode=dark&amp;v=2026-12-31"
+      width="100%"
+      alt="Soham Lodh's Pixel Studio — Kolkata, India"
+    />
+  </picture>
+</a>
+</div>
 
 <br/>
 <a href="https://portfolio-soham-lodh.vercel.app/">
